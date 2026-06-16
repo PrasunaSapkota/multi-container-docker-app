@@ -1,0 +1,6 @@
+.git/
+*.log
+.env
+README.md
+*.md
+.DS_Store

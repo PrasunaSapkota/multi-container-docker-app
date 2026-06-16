@@ -1,0 +1,35 @@
+services:
+  # ─── Web Service ───
+  web:
+    build: ./web
+    container_name: portfolio_web
+    ports:
+      - "8080:80"
+    depends_on:
+      - db
+      - cache
+    restart: unless-stopped
+
+  # ─── Database Service ───
+  db:
+    image: postgres:16
+    container_name: portfolio_db
+    environment:
+      POSTGRES_USER: appuser
+      POSTGRES_PASSWORD: apppassword
+      POSTGRES_DB: appdb
+    volumes:
+      - db_data:/var/lib/postgresql/data
+    restart: unless-stopped
+
+  # ─── Cache Service ───
+  cache:
+    image: redis:7-alpine
+    container_name: portfolio_cache
+    volumes:
+      - cache_data:/data
+    restart: unless-stopped
+
+volumes:
+  db_data:
+  cache_data:

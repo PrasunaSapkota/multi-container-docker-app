@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My DevOps Portfolio App</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: 'Segoe UI', system-ui, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            padding: 20px;
+        }
+        .container {
+            text-align: center;
+            background: rgba(255, 255, 255, 0.1);
+            padding: 50px;
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+            max-width: 600px;
+        }
+        h1 { font-size: 2.5em; margin-bottom: 20px; }
+        .stack { 
+            display: flex; 
+            gap: 20px; 
+            justify-content: center; 
+            margin-top: 30px;
+            flex-wrap: wrap;
+        }
+        .service {
+            background: rgba(255, 255, 255, 0.2);
+            padding: 15px 25px;
+            border-radius: 10px;
+            font-weight: bold;
+        }
+        .footer { margin-top: 30px; opacity: 0.8; font-size: 0.9em; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🐳 Multi-Container DevOps App</h1>
+        <p>Built by: <strong>Prasuna</strong></p>
+        <p>Running on Docker Compose</p>
+        <div class="stack">
+            <div class="service">🌐 nginx</div>
+            <div class="service">🗄️ postgres</div>
+            <div class="service">⚡ redis</div>
+        </div>
+        <p class="footer">Day 28 — Week 4 Capstone Project</p>
+    </div>
+</body>
+</html>
